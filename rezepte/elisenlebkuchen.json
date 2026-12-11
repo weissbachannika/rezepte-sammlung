@@ -9,31 +9,36 @@
     "prep": 60,
     "total": 85
   },
-  "amount": 20,
+  "amount": 35,
   "ingredients": [
-    "500 g feinster Zucker",
-    "250 ml Aquafaba",
-    "250 g gemahlene Mandeln",
-    "250 g gemahlene Haselnüsse",
-    "100 g Zitronat",
+    "250 g feinster Zucker",
+    "125 ml Aquafaba (circa die Menge Wasser von einer Dose Kichererbsen)",
+    "140 g gemahlene Mandeln",
+    "140 g gemahlene Haselnüsse",
     "100 g Orangeat",
-    "20 g Zimt",
-    "½ Muskatnuss",
-    "die geriebene Schale von 2 Bio Zitronen",
-    "Zartbitter Kuvertüre",
-    "Oblaten"
+    "10 g Zimt",
+    "1/4 Muskatnuss",
+    "die geriebene Schale von 1-2 Bio Zitronen",
+    "300 g Zartbitter Kuvertüre",
+    "30-40 Oblaten (5 cm Durchmesser)"
   ],
   "spices": [],
   "steps": [
     "Das Aquafaba und den Zucker schaumig rühren.",
-    "Das Zitronat und Orangeat zusammen mit den Mandeln und Haselnüssen im Mixer zerkleinern (damit das alleine nicht so verklebt).",
+    "Das Zitronat und/oder Orangeat klein hacken oder zusammen mit einem Teil der Mandeln und Haselnüssen im Mixer zerkleinern (damit das alleine nicht so verklebt).",
+    "Alle Haselnüsse und Mandeln mit dem Orangeat, dem Zimt und der Mauskatnuss vermischen",
     "In diese Mischung die Zitronenschalen hinzufügen und mit dem Zuckerschaum vorsichtig zu einem Teig vermischen.",
     "Der Teig muss weich sein, darf aber nicht auseinanderlaufen. Falls der Teig zu dünn ist, etwas mehr Mandeln/Haselnüsse/Paniermehl unterrühren.",
     "Die Masse auf Oblaten streichen (ca. ½ cm dick) und diese mit etwas Abstand voneinander auf ein mit Backpapier ausgelegtes Blech legen.",
-    "Das Ganze bei 150°C für **20–30 Minuten** backen.",
+    "Das Ganze bei 150°C für **20-25 Minuten** backen.",
     "Die Kuvertüre in einem Wasserbad schmelzen und diese auf die noch heißen Lebkuchen streichen."
   ],
-  "notes": "",
+  "notes": [
+    "Das Verhältnis zwischen Mandeln und Haselnüssen kann auch angepasst werden, insgesamt sollten es einfach ca. 260-300 g sein",
+    "Statt Orangeat kann man auch Zitronat benutzen, dann würde ich aber statt der Schale von Zitronen die von Orangen nutzen",
+    "Bei der doppelten Menge 100 g Orangeat und 100 g Zitronat benutzen",
+    "(Dieses Rezept habe ich nach dem letzten Mal angepasst und halbiert, so genau wie das hier also steht wurde es noch nicht getestet.)"
+  ],
   "credits": "Trudi",
   "image": "./images/Lebkuchen.jpg"
 }
