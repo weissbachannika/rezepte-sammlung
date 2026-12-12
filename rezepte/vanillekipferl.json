@@ -1,0 +1,40 @@
+{
+  "id": "name",
+  "file": "name.json",
+  "title": "Name",
+  "tags": [
+    "Süßes", "Backen", "Winter", "Kekse"
+  ],
+  "materials": [
+    ""
+  ],
+  "time": {
+    "prep": 30,
+    "total": 70
+  },
+  "amount": 20,
+  "ingredients": [
+    "150 g vegane Butter",
+    "230 g Mehl",
+    "100 g Puderzucker",
+    "100 g gemahlene Mandeln (hell)",
+    "1 Pck. Vanillezucker",
+    "Vanillezucker zum Einwälzen"
+  ],
+  "spices": [
+    ""
+  ],
+  "steps": [
+    "Die Butter mit dem Puderzucker verkneten.",
+    "Die restlichen Zutaten auch dazu geben und zu einem Teig kneten.",
+    "Den Teig etwa **30 Minuten** im Kühlschrank ruhen lassen.",
+    "Dann den Ofen auf 160 °C Umluft vorheizen.",
+    "Aus dem Teig Kipferl formen und mit etwas Abstand auf eine mit Backpapier ausgelegtes Blech legen.",
+    "Die Kekse für etwa **10 Minuten** backen und danach direkt in dem Vanillezucker wälzen."
+  ],
+  "notes": [
+    ""
+  ],
+  "credits": "Jojo",
+  "image": ""
+}

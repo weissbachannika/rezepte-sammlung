@@ -79,6 +79,7 @@ export const recipeFileNames = [
   "tortelliniauflauf.json",
   "tzatziki.json",
   "ueberbackener_lauch.json",
+  "vanillekipferl.json",
   "zimtschneckenkekse.json",
   "zimtwecken.json"
 ];
