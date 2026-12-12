@@ -9,6 +9,7 @@ export const recipeFileNames = [
   "bruschetta.json",
   "burger_patties.json",
   "buttermilchkuchen_mit_mandeln.json",
+  "butterplaetzchen.json",
   "chili_con_soja.json",
   "chocolate_chip_cookies.json",
   "gnocchi_salat.json",
@@ -44,12 +45,14 @@ export const recipeFileNames = [
   "kartoffelpueree.json",
   "kartoffelspalten.json",
   "knoblauchbutter.json",
+  "kokosmakronen.json",
   "kuerbissuppe.json",
   "lasagne.json",
   "limetten_mohnkuchen.json",
   "loaded_suesskartoffel.json",
   "marinierter_spargel-erdbeer_salat.json",
   "marzipan-husarenkrapfen.json",
+  "marzipankartoffeln.json",
   "maultaschen_pfanne.json",
   "moehrendurcheinander.json",
   "nudeln_mit_gemuese-sahne-sosse.json",
@@ -82,17 +85,20 @@ export const recipeFileNames = [
 
 /* 
 {
-  "id": "rxy",
-  "title": "",
+  "id": "name",
+  "file": "name.json",
+  "title": "Name",
   "tags": [
+    "Süßes", "Hauptgericht", "Low-Effort", "Backen", "Nudeln", "Beilage", "Hausmannskost", "Italienisch", "Asiatisch", "Snack", "High-Protein", "Vorspeise", "One-Pot", "Kartoffeln", "Salat", "Dip", "Frühstück", "Kuchen", "Sommer", "Soße", "Winter", "Kekse", "Reis", "Aufstrich", "Curry", "Mexikanisch", "Suppe", "Französisch", "Griechisch", "Indisch", "Herbst", "Ostern"
+  ],
+  "materials": [
     ""
   ],
-  "materials": "",
   "time": {
-    "prep": a,
-    "total": b
+    "prep": 0,
+    "total": 0
   },
-  "amount": x,
+  "amount": 0,
   "ingredients": [
     ""
   ],

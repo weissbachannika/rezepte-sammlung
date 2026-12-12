@@ -1,0 +1,33 @@
+{
+  "id": "marzipankartoffeln",
+  "file": "marzipankartoffeln.json",
+  "title": "Marzipankartoffeln",
+  "tags": [
+    "Süßes", "Low-Effort", "Snack", "Kartoffeln", "Winter"
+  ],
+  "materials": "",
+  "time": {
+    "total": 15
+  },
+  "amount": 15,
+  "ingredients": [
+    "100 g Marzipanrohmasse",
+    "70 g Puderzucker",
+    "1/2 EL ungesüßter Backkakao"
+  ],
+  "spices": [
+    ""
+  ],
+  "steps": [
+    "Das Marzipan gut mit dem Puderzucker verkneten",
+    "Die Masse in kleine Stücke teilen (je circa 10 g) und zu Kugeln rollen",
+    "Den Backkakao auf einen Teller oder eine Schüssel sieben und die Kugeln darin wälzen", 
+    "Überschüssigen Kakao in einem Sieb leicht abklopfen"
+  ],
+  "notes": [
+    "Wenn die Marzipan-Puderzucker-Masse noch sehr klebrig ist, etwas mehr Puderzucker einkneten.",
+    "In einer Keksdose oder luftdichtem Glas an einem kühlen, trockenem Ort aufberaren, dann sollten die sich circa einen Monat halten."
+  ],
+  "credits": "[einfachbacken.de](https://www.einfachbacken.de/rezepte/marzipankartoffeln-rezept-zum-selbermachen)",
+  "image": "./images/Marzipankartoffeln.jpg"
+}

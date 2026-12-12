@@ -1,0 +1,41 @@
+{
+  "id": "butterplaetzchen",
+  "file": "butterplaetzchen.json",
+  "title": "Butterplätzchen",
+  "tags": [
+    "Süßes", "Backen", "Winter", "Kekse"
+  ],
+  "materials": "Nudelholz",
+  "time": {
+    "prep": 45,
+    "total": 90
+  },
+  "amount": 36,
+  "ingredients": [
+    "250 g Mehl",
+    "125 g Zucker",
+    "2 Päckchen Vanillezucker",
+    "Veganer Ersatz für 1 Ei",
+    "150 g kalte Butter",
+    "Mehl für die Arbeitsfläche",
+    "Zuckerguss, Streusel, etc. zum verzieren"
+  ],
+  "spices": [
+    ""
+  ],
+  "steps": [
+    "Zuerst alle Trockenen Zutaten mischen dann den Ei-Ersatz und die Butter (in kleine Stückchen geschnitten) dazu geben und zu einem glatten Teig kneten. Nicht zu lange kneten, damit der Teig nicht so weich und klebrig wird.",
+    "Den Teig zu einer Kugel formen und entweder in einer luftdichten Dose oder in Klarsichtfolie eingewickelt für minestens **30 Minuten** im Kühlschrank ruhen lassen.",
+    "Danach den ofen auf 180 °C vorheizen, ein Backblech mit Backpapier auslegen und die Arbeitsfläche bemehlen.",
+    "Den gekühlten Teig teilen und den Teil der nicht direkt benuzt wird wieder in den Kühlschrank legen.",
+    "Den anderen Teil mit etwas Mehl bestäuben und auf der Arbeitsfläche mit einem Nudelholz circa 3 mm dick ausrollen.",
+    "Mit Plätzchenausstechern Formen deiner Wahl ausstechen und auf das Backblech legen. Teigreste immer wieder neu verkneten und ausrollen und ggf. zwischen durch nochmal kühlen.",
+    "Wenn ein Blech voll ist, die Plätzchen für etwa **10 Minuten** backen, bis sie ganz leicht zu bräunen beginnen (nicht zu lange!).",
+    "Dann die Kekse etwas abkühlen lassen und nach Belieben verziehren."
+  ],
+  "notes": [
+    "Am Besten als Ei-Ersatz eignet sich hier vermutlich ein gekauftes Pulver o.Ä., das man dann nur mit Wasser mischen muss, das sollte die Konsistenz und Farbe des Teiges nicht zu sehr verändern."
+  ],
+  "credits": "Sendung mit der Maus (Backbuch)",
+  "image": ""
+}

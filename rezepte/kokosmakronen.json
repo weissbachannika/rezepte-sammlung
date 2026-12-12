@@ -1,0 +1,41 @@
+{
+  "id": "kokosmakronen",
+  "file": "kokosmakronen.json",
+  "title": "Kokosmakronen",
+  "tags": [
+    "Süßes", "Backen", "Winter", "Kekse"
+  ],
+  "materials": "",
+  "time": {
+    "prep": 25,
+    "total": 60
+  },
+  "amount": 25,
+  "ingredients": [
+    "200 g Kokosraspel",
+    "100 g Zucker",
+    "1 Päckchen Vanillezucker",
+    "35 g Mehl",
+    "eine Prise Salz",
+    "100 g Marzipanrohmasse",
+    "1 EL geschmacksneutrales Öl",
+    "100 ml Hafermilch",
+    "50 g Zartbitter Kuvertüre"
+  ],
+  "spices": [
+    ""
+  ],
+  "steps": [
+    "Den Backofen auf 175 °C Ober-/Unterhitze vorheizen und ein Backblech mit Backpapier vorbereiten.",
+    "Kokosraspel, Zucker, Vanillezucker, Mehl und Salz in einer Rührschüssel gründlich miteinander vermengen.",
+    "Die Marzipanrohmasse in grobe Stücke zupfen und zusammen mit dem Öl sowie der Hafermilch zu den trockenen Zutaten geben. Alles zu einer homogenen Masse verkneten.",
+    "Mit leicht angefeuchteten Händen etwa 20 g schwere Kugeln aus der Masse formen, mit auf das Backblech setzen und vorsichtig zu kleinen Halbkugeln flachdrücken.",
+    "Die Makronen auf mittlerer Schiene circa **15-20 Minuten** backen und anschließend vollständig auskühlen lassen.",
+    "Zum Schluss die Kuvertüre in einem Wasserbad schmelzen und die abgekühlten Makronen nach Belieben damit überziehen oder darin eintauchen."
+  ],
+  "notes": [
+    "Da die Masse recht klebrig ist, hilft es, die Hände beim Formen zwischendurch immer wieder mit etwas Wasser anzufeuchten."
+  ],
+  "credits": "[veggie-einhorn.de](https://veggie-einhorn.de/einfache-vegane-kokosmakronen/)",
+  "image": "./images/Kokosmakronen.jpg"
+}
