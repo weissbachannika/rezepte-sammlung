@@ -3,7 +3,7 @@
   "file": "nudeln_mit_gemuese-sahne-sosse.json",
   "title": "Nudeln mit Gemüse-Sahne-Soße",
   "tags": [
-    "Hauptgericht", "Italienisch", "Nudeln", "Low-Effort"
+    "Hauptgericht", "Italienisch", "Nudeln", "Low-Effort", "Picky Pick"
   ],
   "materials": 
     "",
@@ -14,8 +14,7 @@
   "ingredients": [
     "300 g Nudeln deiner Wahl",
     "1 Zwiebel",
-    "2 Zucchinis",
-    "ca. 200 g Champignons",
+    "400 g Gemüse deiner Wahl (Zucchini, Pilze, Brokkoli, Erbsen, etc. ",
     "200 g Räuchertofu",
     "400 ml Pﬂanzensahne"
   ],
@@ -27,7 +26,7 @@
     "Salz & Pfeffer"
   ],
   "steps": [
-    "Zwiebel klein würfeln, Zucchini halbieren und in Scheiben schneiden, Champignons in Scheiben schneiden und Knoblauch schälen und pressen",
+    "Zwiebel klein würfeln, Gemüse in kleine Stücke schneiden schneiden und Knoblauch schälen und pressen",
     "Mit den Händen überﬂüssige Flüssigkeit aus dem Tofu auspressen",
     "Anschließend in kleine Würfel schneiden", 
     "Wasser für die Nudeln zum Kochen bringen und salzen und die Nudeln kochen", 
